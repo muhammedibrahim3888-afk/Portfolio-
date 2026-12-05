@@ -1,0 +1,109 @@
+/* Body */
+body {
+    background-color: #f0f0f0;
+    color: black;
+}
+
+/* Navigation */
+nav {
+    background-color: rgb(14, 14, 177);
+    padding: 10px;
+}
+.logo {
+    color: rgb(255, 255, 255);
+}
+nav li {
+    display: inline-block;
+    padding: 5px;
+}
+nav a {
+    color: white;
+}
+a {
+    text-decoration: none;
+}
+
+/* Headings */
+h2 {
+    color: rgb(14, 14, 177);
+}
+h3 {
+    color: purple;
+}
+
+/* Hero */
+.hero {
+    background-color: lightgray;
+    padding: 20px;
+}
+.profile-pic {
+    width: 150px;
+    border: 3px solid orange;
+}
+.hero span {
+    color: purple;
+}
+.btn {
+    background-color: orange;
+    color: black;
+    padding: 10px;
+}
+
+/* All sections */
+#about, #education, #skills, #projects, #workshops, #contact {
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Cards (Education and Projects) */
+.card {
+    width: 28%;
+    display: inline-block;
+    border: 1px solid black;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: white;
+}
+.year {
+    color: gray;
+}
+.done {
+    background-color: lightgreen;
+    padding: 5px;
+}
+.progress {
+    background-color: lightyellow;
+    padding: 5px;
+}
+
+/* Skills */
+.tags li {
+    display: inline-block;
+    background-color: rgb(14, 14, 177);
+    color: white;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+/* Workshops */
+.timeline li {
+    background-color: lightyellow;
+    padding: 10px;
+    margin-top: 10px;
+    border-left: 5px solid orange;
+}
+
+/* Contact */
+.contact-box {
+    border: 1px solid black;
+    padding: 15px;
+    background-color: white;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(14, 14, 177);
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
