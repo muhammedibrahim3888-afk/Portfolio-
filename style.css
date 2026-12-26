@@ -1,0 +1,290 @@
+/* ===== General ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+section {
+    padding: 70px 10%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #1e3a5f;
+    margin-bottom: 35px;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #f59e0b;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+a {
+    color: #1e3a5f;
+}
+
+/* ===== Navigation ===== */
+header {
+    background-color: #1e3a5f;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #f59e0b;
+}
+
+/* ===== Hero ===== */
+.hero {
+    background: linear-gradient(135deg, #1e3a5f, #2f5d8a);
+    color: #fff;
+    text-align: center;
+    padding: 90px 10%;
+}
+
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid #f59e0b;
+    object-fit: cover;
+    margin-bottom: 20px;
+    background-color: #ccc;
+}
+
+.hero h2 {
+    color: #fff;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero h2::after {
+    display: none;
+}
+
+.hero h2 span {
+    color: #f59e0b;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #f59e0b;
+    color: #1e3a5f;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #fff;
+}
+
+/* ===== About ===== */
+#about p {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* ===== Cards (Education & Projects) ===== */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid #1e3a5f;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #1e3a5f;
+    margin-bottom: 8px;
+}
+
+.place {
+    font-weight: 600;
+}
+
+.year {
+    color: #777;
+    font-size: 0.95rem;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.done {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.progress {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* ===== Skills ===== */
+#skills {
+    background-color: #fff;
+}
+
+.skills-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.skills-box h3 {
+    color: #1e3a5f;
+    margin-bottom: 15px;
+}
+
+.tags {
+    list-style: none;
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.tags li {
+    background-color: #1e3a5f;
+    color: #fff;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* ===== Workshops ===== */
+.timeline {
+    list-style: none;
+    max-width: 700px;
+    margin: auto;
+    border-left: 4px solid #f59e0b;
+}
+
+.timeline li {
+    background-color: #fff;
+    margin: 0 0 20px 25px;
+    padding: 18px 22px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.timeline h3 {
+    color: #1e3a5f;
+    font-size: 1.1rem;
+}
+
+.timeline p {
+    color: #777;
+}
+
+/* ===== Contact ===== */
+#contact {
+    background-color: #fff;
+}
+
+.contact-box {
+    max-width: 500px;
+    margin: auto;
+    background-color: #f4f6f9;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact-box p {
+    margin-bottom: 10px;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #1e3a5f;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+        gap: 10px;
+    }
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+}
